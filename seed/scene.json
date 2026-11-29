@@ -1,0 +1,863 @@
+{
+ "classes": [
+  "void",
+  "floor",
+  "ceiling",
+  "wall",
+  "door",
+  "window_frame",
+  "ceiling_light",
+  "radiator",
+  "desk",
+  "cabinet",
+  "column",
+  "stair",
+  "ac_unit",
+  "sign"
+ ],
+ "stations": [
+  {
+   "id": 1,
+   "level": 0,
+   "x": 3.0,
+   "y": 3.0,
+   "z": 1.6,
+   "room": "Office A"
+  },
+  {
+   "id": 2,
+   "level": 0,
+   "x": 9.5,
+   "y": 3.0,
+   "z": 1.6,
+   "room": "Office B"
+  },
+  {
+   "id": 3,
+   "level": 0,
+   "x": 16.7,
+   "y": 3.2,
+   "z": 1.6,
+   "room": "Office C"
+  },
+  {
+   "id": 4,
+   "level": 0,
+   "x": 3.0,
+   "y": 6.3,
+   "z": 1.6,
+   "room": "Corridor"
+  },
+  {
+   "id": 5,
+   "level": 0,
+   "x": 4.5,
+   "y": 6.3,
+   "z": 1.6,
+   "room": "Corridor"
+  },
+  {
+   "id": 6,
+   "level": 0,
+   "x": 9.5,
+   "y": 6.3,
+   "z": 1.6,
+   "room": "Corridor"
+  },
+  {
+   "id": 7,
+   "level": 0,
+   "x": 15.0,
+   "y": 6.3,
+   "z": 1.6,
+   "room": "Corridor"
+  },
+  {
+   "id": 8,
+   "level": 0,
+   "x": 16.7,
+   "y": 6.3,
+   "z": 1.6,
+   "room": "Corridor"
+  },
+  {
+   "id": 9,
+   "level": 0,
+   "x": 4.5,
+   "y": 10.2,
+   "z": 1.6,
+   "room": "Meeting room"
+  },
+  {
+   "id": 10,
+   "level": 0,
+   "x": 15.0,
+   "y": 9.6,
+   "z": 1.6,
+   "room": "Archive"
+  },
+  {
+   "id": 11,
+   "level": 1,
+   "x": 3.0,
+   "y": 6.0,
+   "z": 4.9,
+   "room": "Open office"
+  },
+  {
+   "id": 12,
+   "level": 1,
+   "x": 8.0,
+   "y": 6.0,
+   "z": 4.9,
+   "room": "Open office"
+  },
+  {
+   "id": 13,
+   "level": 1,
+   "x": 6.0,
+   "y": 2.4,
+   "z": 4.9,
+   "room": "Open office"
+  },
+  {
+   "id": 14,
+   "level": 1,
+   "x": 11.0,
+   "y": 5.1,
+   "z": 4.9,
+   "room": "Open office"
+  },
+  {
+   "id": 15,
+   "level": 1,
+   "x": 13.2,
+   "y": 5.1,
+   "z": 4.9,
+   "room": "Studio"
+  },
+  {
+   "id": 16,
+   "level": 1,
+   "x": 15.5,
+   "y": 3.4,
+   "z": 4.9,
+   "room": "Studio"
+  },
+  {
+   "id": 17,
+   "level": 1,
+   "x": 15.5,
+   "y": 9.0,
+   "z": 4.9,
+   "room": "Lab"
+  }
+ ],
+ "rooms": [
+  {
+   "level": 0,
+   "name": "Office A",
+   "poly": [
+    [
+     0,
+     0
+    ],
+    [
+     6.8,
+     0
+    ],
+    [
+     6.8,
+     5.4
+    ],
+    [
+     0,
+     5.4
+    ]
+   ]
+  },
+  {
+   "level": 0,
+   "name": "Office B",
+   "poly": [
+    [
+     6.8,
+     0
+    ],
+    [
+     13.6,
+     0
+    ],
+    [
+     13.6,
+     5.4
+    ],
+    [
+     6.8,
+     5.4
+    ]
+   ]
+  },
+  {
+   "level": 0,
+   "name": "Office C",
+   "poly": [
+    [
+     13.6,
+     0
+    ],
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     5.4
+    ],
+    [
+     13.6,
+     5.4
+    ]
+   ]
+  },
+  {
+   "level": 0,
+   "name": "Corridor",
+   "poly": [
+    [
+     0,
+     5.4
+    ],
+    [
+     20,
+     5.4
+    ],
+    [
+     20,
+     7.2
+    ],
+    [
+     0,
+     7.2
+    ]
+   ]
+  },
+  {
+   "level": 0,
+   "name": "Meeting room",
+   "poly": [
+    [
+     0,
+     7.2
+    ],
+    [
+     10,
+     7.2
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     0,
+     12
+    ]
+   ]
+  },
+  {
+   "level": 0,
+   "name": "Archive",
+   "poly": [
+    [
+     10,
+     7.2
+    ],
+    [
+     20,
+     7.2
+    ],
+    [
+     20,
+     12
+    ],
+    [
+     10,
+     12
+    ]
+   ]
+  },
+  {
+   "level": 1,
+   "name": "Open office",
+   "poly": [
+    [
+     0,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     0,
+     12
+    ]
+   ]
+  },
+  {
+   "level": 1,
+   "name": "Studio",
+   "poly": [
+    [
+     12,
+     0
+    ],
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     6
+    ],
+    [
+     12,
+     6
+    ]
+   ]
+  },
+  {
+   "level": 1,
+   "name": "Lab",
+   "poly": [
+    [
+     12,
+     6
+    ],
+    [
+     20,
+     6
+    ],
+    [
+     20,
+     12
+    ],
+    [
+     12,
+     12
+    ]
+   ]
+  }
+ ],
+ "walls": [
+  {
+   "level": 0,
+   "a": [
+    0,
+    0
+   ],
+   "b": [
+    20.0,
+    0
+   ],
+   "thickness": 0.3,
+   "openings": [
+    {
+     "offset": 1.5,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 4.6,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 8.5,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 11.6,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 15.5,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 17.9,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    }
+   ]
+  },
+  {
+   "level": 0,
+   "a": [
+    0,
+    12.0
+   ],
+   "b": [
+    20.0,
+    12.0
+   ],
+   "thickness": 0.3,
+   "openings": [
+    {
+     "offset": 2.0,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 6.0,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 12.0,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 16.0,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    }
+   ]
+  },
+  {
+   "level": 0,
+   "a": [
+    0,
+    0
+   ],
+   "b": [
+    0,
+    12.0
+   ],
+   "thickness": 0.3,
+   "openings": [
+    {
+     "offset": 1.6,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 9.0,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    }
+   ]
+  },
+  {
+   "level": 0,
+   "a": [
+    20.0,
+    0
+   ],
+   "b": [
+    20.0,
+    12.0
+   ],
+   "thickness": 0.3,
+   "openings": [
+    {
+     "offset": 1.6,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 5.2,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 9.0,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "a": [
+    0,
+    0
+   ],
+   "b": [
+    20.0,
+    0
+   ],
+   "thickness": 0.3,
+   "openings": [
+    {
+     "offset": 1.5,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 4.6,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 8.5,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 11.6,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 15.5,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 17.9,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "a": [
+    0,
+    12.0
+   ],
+   "b": [
+    20.0,
+    12.0
+   ],
+   "thickness": 0.3,
+   "openings": [
+    {
+     "offset": 2.0,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 6.0,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 12.0,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 16.0,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "a": [
+    0,
+    0
+   ],
+   "b": [
+    0,
+    12.0
+   ],
+   "thickness": 0.3,
+   "openings": [
+    {
+     "offset": 1.6,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 9.0,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "a": [
+    20.0,
+    0
+   ],
+   "b": [
+    20.0,
+    12.0
+   ],
+   "thickness": 0.3,
+   "openings": [
+    {
+     "offset": 1.6,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    },
+    {
+     "offset": 5.2,
+     "width": 1.0,
+     "sill": 0.0,
+     "head": 2.1,
+     "kind": "door",
+     "swing": -1
+    },
+    {
+     "offset": 9.0,
+     "width": 1.6,
+     "sill": 0.9,
+     "head": 2.3,
+     "kind": "window",
+     "swing": 1
+    }
+   ]
+  },
+  {
+   "level": 0,
+   "a": [
+    0,
+    5.4
+   ],
+   "b": [
+    20.0,
+    5.4
+   ],
+   "thickness": 0.12,
+   "openings": [
+    {
+     "offset": 2.5,
+     "width": 0.95,
+     "sill": 0.0,
+     "head": 2.1,
+     "kind": "door",
+     "swing": -1
+    },
+    {
+     "offset": 9.0,
+     "width": 0.95,
+     "sill": 0.0,
+     "head": 2.1,
+     "kind": "door",
+     "swing": -1
+    },
+    {
+     "offset": 16.2,
+     "width": 0.95,
+     "sill": 0.0,
+     "head": 2.1,
+     "kind": "door",
+     "swing": -1
+    }
+   ]
+  },
+  {
+   "level": 0,
+   "a": [
+    0,
+    7.2
+   ],
+   "b": [
+    20.0,
+    7.2
+   ],
+   "thickness": 0.12,
+   "openings": [
+    {
+     "offset": 4.0,
+     "width": 0.95,
+     "sill": 0.0,
+     "head": 2.1,
+     "kind": "door",
+     "swing": 1
+    },
+    {
+     "offset": 14.5,
+     "width": 0.95,
+     "sill": 0.0,
+     "head": 2.1,
+     "kind": "door",
+     "swing": 1
+    }
+   ]
+  },
+  {
+   "level": 0,
+   "a": [
+    6.8,
+    0
+   ],
+   "b": [
+    6.8,
+    5.4
+   ],
+   "thickness": 0.12,
+   "openings": []
+  },
+  {
+   "level": 0,
+   "a": [
+    13.6,
+    0
+   ],
+   "b": [
+    13.6,
+    5.4
+   ],
+   "thickness": 0.12,
+   "openings": []
+  },
+  {
+   "level": 0,
+   "a": [
+    10.0,
+    7.2
+   ],
+   "b": [
+    10.0,
+    12.0
+   ],
+   "thickness": 0.12,
+   "openings": []
+  },
+  {
+   "level": 1,
+   "a": [
+    12.0,
+    0
+   ],
+   "b": [
+    12.0,
+    12.0
+   ],
+   "thickness": 0.12,
+   "openings": [
+    {
+     "offset": 4.6,
+     "width": 0.95,
+     "sill": 0.0,
+     "head": 2.1,
+     "kind": "door",
+     "swing": -1
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "a": [
+    12.0,
+    6.0
+   ],
+   "b": [
+    20.0,
+    6.0
+   ],
+   "thickness": 0.12,
+   "openings": [
+    {
+     "offset": 3.0,
+     "width": 0.95,
+     "sill": 0.0,
+     "head": 2.1,
+     "kind": "door",
+     "swing": 1
+    }
+   ]
+  }
+ ],
+ "storey_height": 3.3,
+ "clear_height": 3.0
+}
